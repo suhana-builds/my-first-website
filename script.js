@@ -5,7 +5,7 @@ function check(choice){
         alert("Chai approved! mumma please make one😂");
     }
     else if (choice ==2){
-        alert("MOM bank says : Transaction is full😂");
+        alert("MOM, my bank says : Transaction is full😂");
     }
     else{ 
         alert("Padhai to dabake chal rahi hai meri mumma 😏");
